@@ -288,7 +288,12 @@ function onBannerClick(b) {
   font-size: 12px;
   height: 30px;
 }
-.notice-bar :deep(.van-notice-bar) { padding: 0 8px; height: 30px; }
+.notice-bar :deep(.van-notice-bar) {
+  flex: 1;
+  min-width: 0;
+  height: 30px;
+  padding: 0 8px;
+}
 
 /* 分类九宫格 */
 .cat-grid {
