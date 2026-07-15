@@ -1,0 +1,66 @@
+export default {
+  common: {
+    confirm: 'Confirm', cancel: 'Cancel', ok: 'OK', back: 'Back', loading: 'Loading…',
+    empty: 'No data', search: 'Search', edit: 'Edit', delete: 'Delete', save: 'Save',
+    submit: 'Submit', more: 'More', refresh: 'Refresh', share: 'Share', copy: 'Copy',
+    copied: 'Copied', success: 'Success', failed: 'Failed',
+    yuan: 'CNY', piece: 'pc', sold: 'Sold',
+  },
+  tab: { home: 'Home', category: 'Categories', cart: 'Cart', mine: 'Me' },
+  auth: {
+    login: 'Sign In', logout: 'Sign Out', register: 'Sign Up',
+    phone: 'Phone', password: 'Password', smsCode: 'SMS Code',
+    sendSmsCode: 'Send Code', resend: 'Resend',
+    inputPhone: 'Enter phone number', inputPwd: 'Enter password', inputSms: 'Enter SMS code',
+    smsLogin: 'SMS Sign In', pwdLogin: 'Password Sign In', wechatLogin: 'WeChat Sign In',
+    agreeTerms: 'I agree to the Terms and Privacy Policy',
+  },
+  product: {
+    detail: 'Product Detail', price: 'Price', originPrice: 'Original Price', stock: 'Stock',
+    sales: 'Sales', rating: 'Rating', reviews: 'Reviews', sku: 'Variant',
+    addCart: 'Add to Cart', buyNow: 'Buy Now', soldOut: 'Sold Out',
+    offShelf: 'Off Shelf', favorite: 'Favorite', unfavorite: 'Unfavorite',
+    inStock: 'In Stock', outOfStock: 'Out of Stock',
+  },
+  cart: {
+    title: 'Cart', empty: 'Your cart is empty', goShopping: 'Go Shopping',
+    selectAll: 'Select All', selected: '{count} selected', total: 'Total',
+    checkout: 'Checkout', delete: 'Delete Selected', clear: 'Clear',
+  },
+  order: {
+    title: 'My Orders', all: 'All', pendingPay: 'Unpaid', pendingShip: 'To Ship',
+    shipped: 'Shipped', completed: 'Completed', cancelled: 'Cancelled',
+    refunding: 'Refunding', refunded: 'Refunded',
+    payNow: 'Pay Now', confirmReceive: 'Confirm Receipt', applyRefund: 'Refund',
+    rateProduct: 'Rate', logistics: 'Tracking', autoCancelIn: 'Auto-cancel in {time}',
+    placeOrder: 'Place Order', payAmount: 'Amount', deliveryAddress: 'Address',
+    selectAddress: 'Select Address', remark: 'Note', remarkPlaceholder: 'Message to merchant…',
+    shippingFee: 'Shipping', discount: 'Discount', useCoupon: 'Coupon',
+    useBalance: 'Use Balance', usePoints: 'Use Points',
+  },
+  promotion: {
+    seckill: 'Flash Sale', groupBuy: 'Group Buy', bargain: 'Bargain',
+    seckillEndIn: 'Ends in', seckillStartIn: 'Starts in',
+    grabIt: 'Grab Now', goJoin: 'Join Group', helpFriend: 'Cut for Friend',
+  },
+  member: {
+    level: 'Level', points: 'Points', balance: 'Balance', growth: 'Growth',
+    sign: 'Check In', signed: 'Checked In', signStreak: '{n}-day streak',
+    invite: 'Invite Friends', myInvites: 'My Invitations', myCoupons: 'My Coupons',
+    couponCenter: 'Coupon Center', favorites: 'Favorites', footprints: 'Recently Viewed',
+    messages: 'Messages', wallet: 'Wallet', recharge: 'Top Up',
+  },
+  refund: {
+    title: 'Apply Refund', refundOnly: 'Refund Only', returnRefund: 'Return & Refund',
+    reason: 'Reason', amount: 'Amount', description: 'Description',
+    uploadImages: 'Upload Evidence', submit: 'Submit',
+  },
+  address: {
+    name: 'Name', phone: 'Phone', region: 'Region', detail: 'Detail Address',
+    setDefault: 'Set as Default', defaultLabel: 'Default',
+  },
+  empty: {
+    cart: 'Your cart is empty', order: 'No orders yet', address: 'No address added',
+    favorite: 'No favorites yet', coupon: 'No coupons', message: 'No messages',
+  },
+}

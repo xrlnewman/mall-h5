@@ -1,0 +1,65 @@
+export default {
+  common: {
+    confirm: '確認', cancel: '取消', ok: '確定', back: '返回', loading: '載入中…',
+    empty: '暫無資料', search: '搜尋', edit: '編輯', delete: '刪除', save: '儲存',
+    submit: '提交', more: '更多', refresh: '重新整理', share: '分享', copy: '複製',
+    copied: '已複製', success: '操作成功', failed: '操作失敗',
+    yuan: '元', piece: '件', sold: '已售',
+  },
+  tab: { home: '首頁', category: '分類', cart: '購物車', mine: '我的' },
+  auth: {
+    login: '登入', logout: '登出', register: '註冊', phone: '手機號', password: '密碼',
+    smsCode: '驗證碼', sendSmsCode: '取得驗證碼', resend: '重新取得',
+    inputPhone: '請輸入手機號', inputPwd: '請輸入密碼', inputSms: '請輸入驗證碼',
+    smsLogin: '簡訊登入', pwdLogin: '密碼登入', wechatLogin: '微信登入',
+    agreeTerms: '我已閱讀並同意《使用者協議》和《隱私政策》',
+  },
+  product: {
+    detail: '商品詳情', price: '價格', originPrice: '原價', stock: '庫存',
+    sales: '銷量', rating: '評分', reviews: '評價', sku: '規格',
+    addCart: '加入購物車', buyNow: '立即購買', soldOut: '已售罄',
+    offShelf: '已下架', favorite: '收藏', unfavorite: '取消收藏',
+    inStock: '有貨', outOfStock: '缺貨',
+  },
+  cart: {
+    title: '購物車', empty: '購物車空空如也', goShopping: '去逛逛',
+    selectAll: '全選', selected: '已選 {count} 件', total: '合計',
+    checkout: '結算', delete: '刪除選中', clear: '清空',
+  },
+  order: {
+    title: '我的訂單', all: '全部', pendingPay: '待付款', pendingShip: '待發貨',
+    shipped: '已發貨', completed: '已完成', cancelled: '已取消',
+    refunding: '退款中', refunded: '已退款',
+    payNow: '立即支付', confirmReceive: '確認收貨', applyRefund: '申請退款',
+    rateProduct: '評價曬單', logistics: '查看物流', autoCancelIn: '剩餘 {time} 自動取消',
+    placeOrder: '提交訂單', payAmount: '應付', deliveryAddress: '收貨地址',
+    selectAddress: '請選擇收貨地址', remark: '訂單備註', remarkPlaceholder: '想對商家說點啥…',
+    shippingFee: '運費', discount: '優惠', useCoupon: '使用優惠券',
+    useBalance: '使用餘額', usePoints: '使用積分',
+  },
+  promotion: {
+    seckill: '秒殺', groupBuy: '拼團', bargain: '砍價',
+    seckillEndIn: '距結束', seckillStartIn: '距開始',
+    grabIt: '馬上搶', goJoin: '去參團', helpFriend: '幫砍一刀',
+  },
+  member: {
+    level: '等級', points: '積分', balance: '餘額', growth: '成長值',
+    sign: '簽到', signed: '已簽到', signStreak: '連續 {n} 天',
+    invite: '邀請好友', myInvites: '我的邀請', myCoupons: '我的優惠券',
+    couponCenter: '領券中心', favorites: '我的收藏', footprints: '足跡',
+    messages: '訊息', wallet: '錢包', recharge: '充值',
+  },
+  refund: {
+    title: '申請退款', refundOnly: '僅退款', returnRefund: '退貨退款',
+    reason: '退款原因', amount: '退款金額', description: '詳細描述',
+    uploadImages: '上傳憑證', submit: '提交申請',
+  },
+  address: {
+    name: '收件人', phone: '手機號', region: '所在地區', detail: '詳細地址',
+    setDefault: '設為預設', defaultLabel: '預設',
+  },
+  empty: {
+    cart: '購物車空空如也', order: '還沒有訂單', address: '還沒有地址，去新增吧',
+    favorite: '還沒收藏過商品', coupon: '還沒有優惠券', message: '沒有新訊息',
+  },
+}

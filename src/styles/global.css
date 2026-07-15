@@ -1,0 +1,210 @@
+/* ========== 主题色 ========== */
+:root {
+  --color-primary: #ff4d4f;          /* 主色：电商红 */
+  --color-primary-dark: #d9363e;
+  --color-primary-light: #fff5f5;    /* 粉底，用于活动卡背景 */
+  --color-orange: #ff7a45;
+  --color-orange-soft: #ffe7d6;
+  --color-gold: #ffb800;
+  --color-bg: #f7f8fa;
+  --color-card: #fff;
+  --color-border: #f0f0f0;
+  --color-divider: #f5f6f8;
+  --color-text-primary: #1f2329;
+  --color-text-regular: #323233;
+  --color-text-secondary: #8a8f99;
+  --color-text-placeholder: #c8c9cc;
+  --color-success: #07c160;
+  --color-warning: #ff9d24;
+  --color-danger: #ff4d4f;
+  --color-link: #1989fa;
+
+  /* 兼容旧变量名（之前页面用到的） */
+  --primary-color: var(--color-link);
+  --bg-page: var(--color-bg);
+  --text-primary: var(--color-text-primary);
+  --text-secondary: var(--color-text-secondary);
+  --price-color: var(--color-primary);
+
+  /* 阴影 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 4px 14px rgba(0, 0, 0, 0.08);
+  --shadow-banner: 0 8px 24px rgba(255, 77, 79, 0.22);
+
+  /* 圆角 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* 渐变 */
+  --grad-red: linear-gradient(135deg, #ff4d4f 0%, #ff7a45 100%);
+  --grad-red-deep: linear-gradient(135deg, #d9363e 0%, #ff5e62 100%);
+  --grad-gold: linear-gradient(135deg, #ffb800 0%, #ff7a45 100%);
+  --grad-purple: linear-gradient(135deg, #7367f0 0%, #ce9ffc 100%);
+  --grad-blue: linear-gradient(135deg, #1989fa 0%, #5cabff 100%);
+  --grad-night: linear-gradient(135deg, #2b2e4a 0%, #903749 100%);
+}
+
+/* ========== 基础重置 ========== */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+#app { min-height: 100vh; }
+* { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* ========== 通用工具 class ========== */
+.tabbar-placeholder { height: 50px; }
+
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 12px;
+}
+.card-flat { background: var(--color-card); border-radius: var(--radius-md); }
+.card-lg { border-radius: var(--radius-lg); padding: 16px; }
+
+.divider { height: 8px; background: var(--color-bg); }
+
+.muted { color: var(--color-text-secondary); font-size: 13px; }
+.small { font-size: 12px; }
+
+/* ========== 价格 ========== */
+.price { color: var(--color-primary); font-weight: 700; }
+.price::before { content: '¥'; font-size: 0.8em; margin-right: 2px; }
+.price-large { font-size: 22px; font-weight: 800; color: var(--color-primary); }
+.price-large::before { content: '¥'; font-size: 0.65em; margin-right: 2px; font-weight: 600; }
+.price-mid { font-size: 17px; font-weight: 700; color: var(--color-primary); }
+.price-mid::before { content: '¥'; font-size: 0.75em; margin-right: 1px; }
+.price-origin {
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+/* ========== 渐变 banner ========== */
+.gradient-red { background: var(--grad-red); color: #fff; }
+.gradient-gold { background: var(--grad-gold); color: #fff; }
+.gradient-purple { background: var(--grad-purple); color: #fff; }
+.gradient-blue { background: var(--grad-blue); color: #fff; }
+.gradient-night { background: var(--grad-night); color: #fff; }
+
+/* ========== 标签 / tag ========== */
+.chip {
+  display: inline-block;
+  padding: 2px 6px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  font-size: 11px;
+  line-height: 1.4;
+  border-radius: 4px;
+  border: 1px solid #ffd6d7;
+}
+.chip-orange { background: var(--color-orange-soft); color: var(--color-orange); border-color: #ffd0b3; }
+.chip-gold { background: #fff5d6; color: #c89000; border-color: #ffe0a3; }
+
+/* ========== 区块标题 ========== */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 12px 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+.section-title .more {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}
+.section-title-bar::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+  background: var(--grad-red);
+  margin-right: 8px;
+  vertical-align: -2px;
+}
+
+/* ========== 安全区 ========== */
+.safe-bottom { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); }
+
+/* ========== Vant 颜色覆盖（让组件融入红色调） ========== */
+:root {
+  --van-primary-color: #ff4d4f;
+  --van-danger-color: #ff4d4f;
+  --van-tabbar-item-active-color: #ff4d4f;
+  --van-tab-active-text-color: #ff4d4f;
+  --van-tabs-bottom-bar-color: #ff4d4f;
+  --van-checkbox-checked-icon-color: #ff4d4f;
+  --van-radio-checked-icon-color: #ff4d4f;
+  --van-submit-bar-price-color: #ff4d4f;
+  --van-submit-bar-button-background: #ff4d4f;
+  --van-search-content-background: #f5f6f8;
+  --van-cell-vertical-padding: 12px;
+}
+
+/* ========== 通用动画 ========== */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.anim-fade-up { animation: fade-up 0.3s ease-out both; }
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+.anim-pulse { animation: pulse 1.6s ease-in-out infinite; }
+
+/* ========== 空状态 ========== */
+.empty-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  color: var(--color-text-secondary);
+}
+.empty-wrap .empty-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffe7e7, #fff5f5);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 40px;
+  margin-bottom: 14px;
+}
+
+/* ========== 通用 sticky 底栏 ========== */
+.sticky-bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  background: #fff;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.06);
+  z-index: 100;
+}
+
+/* ========== 暗色模式（可选）========== */
+[data-theme="dark"] {
+  --color-bg: #121212;
+  --color-card: #1c1c1e;
+  --color-border: #2a2a2c;
+  --color-divider: #1f1f22;
+  --color-text-primary: #ececec;
+  --color-text-regular: #d2d2d3;
+  --color-text-secondary: #888a90;
+}
+[data-theme="dark"] body { background: var(--color-bg); color: var(--color-text-primary); }

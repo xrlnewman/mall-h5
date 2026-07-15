@@ -1,0 +1,65 @@
+export default {
+  common: {
+    confirm: '确认', cancel: '取消', ok: '确定', back: '返回', loading: '加载中…',
+    empty: '暂无数据', search: '搜索', edit: '编辑', delete: '删除', save: '保存',
+    submit: '提交', more: '更多', refresh: '刷新', share: '分享', copy: '复制',
+    copied: '已复制', success: '操作成功', failed: '操作失败',
+    yuan: '元', piece: '件', sold: '已售',
+  },
+  tab: { home: '首页', category: '分类', cart: '购物车', mine: '我的' },
+  auth: {
+    login: '登录', logout: '退出', register: '注册', phone: '手机号', password: '密码',
+    smsCode: '验证码', sendSmsCode: '获取验证码', resend: '重新获取',
+    inputPhone: '请输入手机号', inputPwd: '请输入密码', inputSms: '请输入验证码',
+    smsLogin: '短信登录', pwdLogin: '密码登录', wechatLogin: '微信登录',
+    agreeTerms: '我已阅读并同意《用户协议》和《隐私政策》',
+  },
+  product: {
+    detail: '商品详情', price: '价格', originPrice: '原价', stock: '库存',
+    sales: '销量', rating: '评分', reviews: '评价', sku: '规格',
+    addCart: '加入购物车', buyNow: '立即购买', soldOut: '已售罄',
+    offShelf: '已下架', favorite: '收藏', unfavorite: '取消收藏',
+    inStock: '有货', outOfStock: '缺货',
+  },
+  cart: {
+    title: '购物车', empty: '购物车空空如也', goShopping: '去逛逛',
+    selectAll: '全选', selected: '已选 {count} 件', total: '合计',
+    checkout: '结算', delete: '删除选中', clear: '清空',
+  },
+  order: {
+    title: '我的订单', all: '全部', pendingPay: '待付款', pendingShip: '待发货',
+    shipped: '已发货', completed: '已完成', cancelled: '已取消',
+    refunding: '退款中', refunded: '已退款',
+    payNow: '立即支付', confirmReceive: '确认收货', applyRefund: '申请退款',
+    rateProduct: '评价晒单', logistics: '查看物流', autoCancelIn: '剩余 {time} 自动取消',
+    placeOrder: '提交订单', payAmount: '应付', deliveryAddress: '收货地址',
+    selectAddress: '请选择收货地址', remark: '订单备注', remarkPlaceholder: '想对商家说点啥…',
+    shippingFee: '运费', discount: '优惠', useCoupon: '使用优惠券',
+    useBalance: '使用余额', usePoints: '使用积分',
+  },
+  promotion: {
+    seckill: '秒杀', groupBuy: '拼团', bargain: '砍价',
+    seckillEndIn: '距结束', seckillStartIn: '距开始',
+    grabIt: '马上抢', goJoin: '去参团', helpFriend: '帮砍一刀',
+  },
+  member: {
+    level: '等级', points: '积分', balance: '余额', growth: '成长值',
+    sign: '签到', signed: '已签到', signStreak: '连续 {n} 天',
+    invite: '邀请好友', myInvites: '我的邀请', myCoupons: '我的优惠券',
+    couponCenter: '领券中心', favorites: '我的收藏', footprints: '足迹',
+    messages: '消息', wallet: '钱包', recharge: '充值',
+  },
+  refund: {
+    title: '申请退款', refundOnly: '仅退款', returnRefund: '退货退款',
+    reason: '退款原因', amount: '退款金额', description: '详细描述',
+    uploadImages: '上传凭证', submit: '提交申请',
+  },
+  address: {
+    name: '收货人', phone: '手机号', region: '所在地区', detail: '详细地址',
+    setDefault: '设为默认', defaultLabel: '默认',
+  },
+  empty: {
+    cart: '购物车空空如也', order: '还没有订单', address: '还没有地址，去添加吧',
+    favorite: '还没收藏过商品', coupon: '还没有优惠券', message: '没有新消息',
+  },
+}
